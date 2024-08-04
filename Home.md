@@ -1,1 +1,1 @@
-Welcome to the sms wiki!
+Welcome to the sms wiki! The info contained here is about internal details of how SeattleMusicScene.info works. If you have any questions or feedback you can reach out to me via email: aviknecht@gmail.com.
